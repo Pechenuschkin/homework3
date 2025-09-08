@@ -3,7 +3,6 @@
 public class Main {
     public static void main(String[] args) {
         System.out.println(" Задача № 1 ");
-
         byte a = 1;
         short b = 2;
         int c = 3;
@@ -17,8 +16,6 @@ public class Main {
         System.out.println(" значение переменной " + " i " + " с типом " + " float " + " равно " + 5f);
         System.out.println(" значение переменной " + " f " + " с типом " + " double " + " равно " + 6);
         System.out.println();
-
-
         System.out.println(" Задача № 2 ");
         float p = 27.12f;
         long l = 987678965549L;
@@ -28,8 +25,6 @@ public class Main {
         short n = 27897;
         byte u = 67;
         System.out.println();
-
-
         System.out.println(" Задача № 3 ");
         byte lp = 23;
         byte as = 27;
@@ -38,8 +33,6 @@ public class Main {
         int oneStudent = totalSheets / (lp + as + ea);
         System.out.println(" на каждого ученика рассчитано " + oneStudent + " листов бумаги ");
         System.out.println();
-
-
         System.out.println(" Задача № 4 ");
         byte minuteBottle = 16 / 2;
         byte minute20 = 20;
@@ -55,20 +48,16 @@ public class Main {
         System.out.println(" За 3 дня машина произвела " + machineDay3 + " штук бутылок ");
         System.out.println(" за месяц машина произвела " + machineMonth + " штук бутылок ");
         System.out.println();
-
-
         System.out.println(" Задача № 5 ");
         byte totalCans = 120;
         byte whiteCan = 2;
         byte brownCan = 4;
         int whiteBrownCan = whiteCan + brownCan;
-        int totalСlasses = totalCans / whiteBrownCan;
-        int totalWhiteCans = totalСlasses * whiteCan;
-        int totalBrownCans = totalСlasses * brownCan;
-        System.out.println(" В школе, где " + totalСlasses + " классов, нужно " + totalWhiteCans + " банок белой краски и " + totalBrownCans + " банок коричневой краски ");
+        int totalClasses = totalCans / whiteBrownCan;
+        int totalWhiteCans = totalClasses * whiteCan;
+        int totalBrownCans = totalClasses * brownCan;
+        System.out.println(" В школе, где " + totalClasses + " классов, нужно " + totalWhiteCans + " банок белой краски и " + totalBrownCans + " банок коричневой краски ");
         System.out.println();
-
-
         System.out.println(" Задача № 6 ");
         short bananas5 = 5 * 80;
         short milk200 = 2 * 105;
@@ -79,8 +68,6 @@ public class Main {
         System.out.println(" Общий вес завтрака " + totalWeightgr + " гр ");
         System.out.println(" Общий вес завтрака " + totalWeightkg + " кг ");
         System.out.println();
-
-
         System.out.println(" Задача № 7 ");
         short weightLoss1 = 250;
         short weightLoss2 = 500;
@@ -92,8 +79,6 @@ public class Main {
         System.out.println(" Во втором случае на похудение уйдёт " + numberDays2 + " дней ");
         System.out.println(" В среднем на похудение уйдёт " + averagenumberDays + " дней ");
         System.out.println();
-
-
         System.out.println(" Задача № 8 ");
         int masha = 67760;
         int denis = 83690;
